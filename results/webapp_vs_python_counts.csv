@@ -1,0 +1,9 @@
+document_id,document,tool,innovation_total,safeguards_total,mandatory_total,voluntary_total,x_score,y_score_weighted
+EU_03,Ethics Guidelines for Trustworthy AI,Python pipeline,237,879,326,586,-57.53,-43.94
+EU_03,Ethics Guidelines for Trustworthy AI,Web application,195,741,322,557,-58.33,-42.38
+EU_07,AI Act,Python pipeline,499,2407,2762,1428,-65.66,48.73
+EU_07,AI Act,Web application,472,2201,2796,1427,-64.68,49.23
+EU_09,Apply AI Strategy,Python pipeline,319,75,53,221,61.93,-67.81
+EU_09,Apply AI Strategy,Web application,313,65,51,216,65.61,-68.22
+EU_13,General-Purpose AI Code of Practice,Python pipeline,86,758,309,221,-79.62,-8.76
+EU_13,General-Purpose AI Code of Practice,Web application,84,586,314,220,-74.93,-7.74

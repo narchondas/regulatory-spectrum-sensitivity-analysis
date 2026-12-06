@@ -1,0 +1,5 @@
+﻿document_id,document,category,legal_force_weight,total_tokens,innovation_total,safeguards_total,mandatory_total,voluntary_total,x_score,y_baseline,y_without_legal_force,y_shift,quadrant_baseline,quadrant_without_legal_force,quadrant_change
+EU_03,Ethics Guidelines for Trustworthy AI,Guidelines,0.7,11048,237,879,326,586,-57.53,-43.94,-28.51,15.43,Safeguards + voluntary,Safeguards + voluntary,No
+EU_07,AI Act,Law,1.5,40588,499,2407,2762,1428,-65.66,48.73,31.84,-16.89,Safeguards + mandatory-binding,Safeguards + mandatory-binding,No
+EU_09,Apply AI Strategy,Policy/strategy,0.8,5095,319,75,53,221,61.93,-67.81,-61.31,6.5,Innovation + voluntary,Innovation + voluntary,No
+EU_13,General-Purpose AI Code of Practice,Code,0.6,9460,86,758,309,221,-79.62,-8.76,16.6,25.36,Safeguards + voluntary,Safeguards + mandatory-binding,Yes

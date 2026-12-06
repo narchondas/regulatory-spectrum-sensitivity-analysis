@@ -1,0 +1,37 @@
+model,model_provider,access,run,date,document_id,document,x_score,y_score,quadrant,read_in_full,note
+ChatGPT (GPT-6 Instant),OpenAI,ChatGPT web chat,1,2026-11-22,EU_03,Ethics Guidelines for Trustworthy AI,-70,-95,Safeguards + voluntary,yes,
+ChatGPT (GPT-6 Instant),OpenAI,ChatGPT web chat,2,2026-11-22/23,EU_03,Ethics Guidelines for Trustworthy AI,-70,-90,Safeguards + voluntary,yes,
+ChatGPT (GPT-6 Instant),OpenAI,ChatGPT web chat,3,2026-11-22/23,EU_03,Ethics Guidelines for Trustworthy AI,-75,-95,Safeguards + voluntary,yes,
+ChatGPT (GPT-6 Instant),OpenAI,ChatGPT web chat,1,2026-11-22,EU_07,AI Act,-58,94,Safeguards + mandatory-binding,no,initial extract incomplete; later chapters retrieved selectively
+ChatGPT (GPT-6 Instant),OpenAI,ChatGPT web chat,2,2026-11-22/23,EU_07,AI Act,-68,96,Safeguards + mandatory-binding,yes,
+ChatGPT (GPT-6 Instant),OpenAI,ChatGPT web chat,3,2026-11-22/23,EU_07,AI Act,-65,95,Safeguards + mandatory-binding,yes,
+ChatGPT (GPT-6 Instant),OpenAI,ChatGPT web chat,1,2026-11-22,EU_09,Apply AI Strategy,76,-86,Innovation + voluntary,yes,
+ChatGPT (GPT-6 Instant),OpenAI,ChatGPT web chat,2,2026-11-22/23,EU_09,Apply AI Strategy,75,-85,Innovation + voluntary,yes,
+ChatGPT (GPT-6 Instant),OpenAI,ChatGPT web chat,3,2026-11-22/23,EU_09,Apply AI Strategy,78,-88,Innovation + voluntary,yes,
+ChatGPT (GPT-6 Instant),OpenAI,ChatGPT web chat,1,2026-11-22,EU_13,General-Purpose AI Code of Practice,-72,-38,Safeguards + voluntary,yes,
+ChatGPT (GPT-6 Instant),OpenAI,ChatGPT web chat,2,2026-11-22/23,EU_13,General-Purpose AI Code of Practice,-65,-35,Safeguards + voluntary,yes,
+ChatGPT (GPT-6 Instant),OpenAI,ChatGPT web chat,3,2026-11-22/23,EU_13,General-Purpose AI Code of Practice,-88,-35,Safeguards + voluntary,yes,
+GLM 5.3 Flash,Zhipu AI,Mistral Vibe Work,1,2026-11-22,EU_03,Ethics Guidelines for Trustworthy AI,-70,-90,Safeguards + voluntary,yes,
+GLM 5.3 Flash,Zhipu AI,Mistral Vibe Work,2,2026-11-22/23,EU_03,Ethics Guidelines for Trustworthy AI,-65,-90,Safeguards + voluntary,yes,
+GLM 5.3 Flash,Zhipu AI,Mistral Vibe Work,3,2026-11-22/23,EU_03,Ethics Guidelines for Trustworthy AI,-65,-90,Safeguards + voluntary,yes,
+GLM 5.3 Flash,Zhipu AI,Mistral Vibe Work,1,2026-11-22,EU_07,AI Act,-60,88,Safeguards + mandatory-binding,no,selected sections read (incl. Art. 95-99)
+GLM 5.3 Flash,Zhipu AI,Mistral Vibe Work,2,2026-11-22/23,EU_07,AI Act,-65,90,Safeguards + mandatory-binding,yes,
+GLM 5.3 Flash,Zhipu AI,Mistral Vibe Work,3,2026-11-22/23,EU_07,AI Act,-62,90,Safeguards + mandatory-binding,yes,
+GLM 5.3 Flash,Zhipu AI,Mistral Vibe Work,1,2026-11-22,EU_09,Apply AI Strategy,65,-70,Innovation + voluntary,yes,
+GLM 5.3 Flash,Zhipu AI,Mistral Vibe Work,2,2026-11-22/23,EU_09,Apply AI Strategy,65,-70,Innovation + voluntary,yes,
+GLM 5.3 Flash,Zhipu AI,Mistral Vibe Work,3,2026-11-22/23,EU_09,Apply AI Strategy,65,-60,Innovation + voluntary,yes,
+GLM 5.3 Flash,Zhipu AI,Mistral Vibe Work,1,2026-11-22,EU_13,General-Purpose AI Code of Practice,-60,-55,Safeguards + voluntary,yes,intensity_x given as moderate although -60 is in the strong band
+GLM 5.3 Flash,Zhipu AI,Mistral Vibe Work,2,2026-11-22/23,EU_13,General-Purpose AI Code of Practice,-60,-45,Safeguards + voluntary,yes,
+GLM 5.3 Flash,Zhipu AI,Mistral Vibe Work,3,2026-11-22/23,EU_13,General-Purpose AI Code of Practice,-65,-40,Safeguards + voluntary,yes,
+Claude (Sonnet 5.5),Anthropic,Claude web chat,1,2026-11-22,EU_03,Ethics Guidelines for Trustworthy AI,-62,-85,Safeguards + voluntary,yes,
+Claude (Sonnet 5.5),Anthropic,Claude web chat,2,2026-11-22/23,EU_03,Ethics Guidelines for Trustworthy AI,-62,-78,Safeguards + voluntary,yes,
+Claude (Sonnet 5.5),Anthropic,Claude web chat,3,2026-11-22/23,EU_03,Ethics Guidelines for Trustworthy AI,-68,-85,Safeguards + voluntary,yes,
+Claude (Sonnet 5.5),Anthropic,Claude web chat,1,2026-11-22,EU_07,AI Act,-62,90,Safeguards + mandatory-binding,yes,
+Claude (Sonnet 5.5),Anthropic,Claude web chat,2,2026-11-22/23,EU_07,AI Act,-62,90,Safeguards + mandatory-binding,yes,
+Claude (Sonnet 5.5),Anthropic,Claude web chat,3,2026-11-22/23,EU_07,AI Act,-55,92,Safeguards + mandatory-binding,yes,
+Claude (Sonnet 5.5),Anthropic,Claude web chat,1,2026-11-22,EU_09,Apply AI Strategy,82,-78,Innovation + voluntary,yes,
+Claude (Sonnet 5.5),Anthropic,Claude web chat,2,2026-11-22/23,EU_09,Apply AI Strategy,82,-78,Innovation + voluntary,yes,
+Claude (Sonnet 5.5),Anthropic,Claude web chat,3,2026-11-22/23,EU_09,Apply AI Strategy,85,-80,Innovation + voluntary,yes,
+Claude (Sonnet 5.5),Anthropic,Claude web chat,1,2026-11-22,EU_13,General-Purpose AI Code of Practice,-68,32,Safeguards + mandatory-binding,no,Model Documentation Form table not read
+Claude (Sonnet 5.5),Anthropic,Claude web chat,2,2026-11-22/23,EU_13,General-Purpose AI Code of Practice,-72,38,Safeguards + mandatory-binding,no,Model Documentation Form table not read
+Claude (Sonnet 5.5),Anthropic,Claude web chat,3,2026-11-22/23,EU_13,General-Purpose AI Code of Practice,-78,45,Safeguards + mandatory-binding,no,Model Documentation Form table not read
