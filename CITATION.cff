@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "Regulatory Spectrum v1.3: sensitivity analysis"
+type: software
+authors:
+  - family-names: Archontas
+    given-names: Nikos
+    orcid: "https://orcid.org/0009-0003-5941-4291"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/narchondas/regulatory-spectrum-sensitivity-analysis"
+keywords:
+  - AI governance
+  - natural language processing
+  - computational text analysis
+  - sensitivity analysis
+  - replication
