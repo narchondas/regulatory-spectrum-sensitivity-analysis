@@ -76,3 +76,10 @@ The code is released under the MIT licence (see LICENSE). The EU documents remai
 Archontas, N. (2026). *Regulatory Spectrum v1.3: sensitivity analysis* [Computer software]. GitHub. https://github.com/narchondas/regulatory-spectrum-sensitivity-analysis
 
 Full citation details for the accompanying paper will be added once it has been published.
+
+
+## Zenodo archive and academic citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24894557.svg)](https://doi.org/10.5281/zenodo.24894557)
+
+Archontas, N. (2026). *Regulatory Spectrum v1.3: sensitivity analysis* (Version 1.3) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24894557
